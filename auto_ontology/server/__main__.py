@@ -6,6 +6,7 @@
 
 from __future__ import annotations
 
+import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
@@ -124,7 +125,7 @@ def main() -> None:
     uvicorn.run(
         app,
         host="0.0.0.0",
-        port=3001,
+        port=int(os.environ.get("PORT", "3001")),
         log_config=None,
     )
 

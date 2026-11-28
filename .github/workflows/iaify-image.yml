@@ -2,7 +2,7 @@ name: iAify image
 
 on:
   push:
-    branches: [fix/container-healthcheck]
+    branches: [fix/sandbox-healthcheck]
 
 permissions:
   contents: read
